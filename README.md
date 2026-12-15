@@ -72,71 +72,71 @@ Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/d
 
 ### 🔭 Niche scout
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`niche-finder`](skills/niche-finder/) | Find breakout channels and cash cows with two preset searches, and turn them into new niche ideas | Ten ranked niche ideas, each with proof and a way to earn beyond AdSense |
-| [`niche-bending`](skills/niche-bending/) | Bend the proven format of one channel, or of channels that already earn, into a new market or language | Four to six ranked bends, each shown as the source niche and the bend with their thumbnails, with proof, who already does it, and first titles |
-| [`niche-watchlist`](skills/niche-watchlist/) | Watch a niche and get the delta since the last run, on a schedule | Dated digest of new and moving channels, each with a short analysis: worth studying or not, working topics, title formulas, best recent video. Config and state files |
+| Skill | Use it when you want to... |
+|---|---|
+| [`niche-finder`](skills/niche-finder/) | Find breakout channels and cash cows with two preset searches, and turn them into new niche ideas |
+| [`niche-bending`](skills/niche-bending/) | Bend the proven format of one channel, or of channels that already earn, into a new market or language |
+| [`niche-watchlist`](skills/niche-watchlist/) | Watch a niche and get the delta since the last run, on a schedule |
 
 ### ⚖️ Validator
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`niche-validator`](skills/niche-validator/) | Decide go or no-go on one niche, or compare a shortlist of up to three, from a sample of up to 100 channels per niche, with the Niche Analyzer scores as a cross-check; a new idea is judged on the two niches it draws on | Verdict; the niche in numbers: typical views, whether small and new channels win, growth and who drives it, pay and effort; channels breaking in; lost ads when notable; Market Size, Unsaturated and Profitable scores, formula and own read; formats, gaps, bending ideas, entry plan; a comparison table first for a shortlist |
+| Skill | Use it when you want to... |
+|---|---|
+| [`niche-validator`](skills/niche-validator/) | Decide go or no-go on one niche, or compare a shortlist of up to three, from a sample of up to 100 channels per niche, with the Niche Analyzer scores as a cross-check; a new idea is judged on the two niches it draws on |
 
 ### 📈 Trend analyst
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`trend-report`](skills/trend-report/) | See what is working in a niche or for a channel, and why | Up to five winning videos with verbatim hooks and why they worked, patterns, ideas |
+| Skill | Use it when you want to... |
+|---|---|
+| [`trend-report`](skills/trend-report/) | See what is working in a niche or for a channel, and why |
 
 ### 🎬 Script analyst
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`script-breakdown`](skills/script-breakdown/) | Break down a video's structure, hook and beats from its transcript. Given a niche or a channel, it picks the top videos itself | Hook verbatim, typed beats with linked timestamps, one-line layout, optional skeleton |
+| Skill | Use it when you want to... |
+|---|---|
+| [`script-breakdown`](skills/script-breakdown/) | Break down a video's structure, hook and beats from its transcript. Given a niche or a channel, it picks the top videos itself |
 
 ### 🎨 Packaging team
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`title-formulas`](skills/title-formulas/) | Get titles you can publish, built on formulas from the trending index, your niche and neighbouring niches. Pairs with `thumbnail-concepts`: titles first | About eight titles with proof, plus a table of their formulas with each one's source, proven or untested |
-| [`thumbnail-concepts`](skills/thumbnail-concepts/) | Get thumbnail concepts that join your video's new angle with the problem your viewers know. Pairs with `title-formulas`: the thumbnail for the chosen title | 50 or more thumbnails viewed, the patterns in the ones worth studying, three concepts that combine them, images or prompts |
+| Skill | Use it when you want to... |
+|---|---|
+| [`title-formulas`](skills/title-formulas/) | Get titles you can publish, built on formulas from the trending index, your niche and neighbouring niches. Pairs with `thumbnail-concepts`: titles first |
+| [`thumbnail-concepts`](skills/thumbnail-concepts/) | Get thumbnail concepts that join your video's new angle with the problem your viewers know. Pairs with `title-formulas`: the thumbnail for the chosen title |
 
 ### 💰 Monetization team
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`revenue-maxxing`](skills/revenue-maxxing/) | Raise what your channel earns (the creator's side): ad revenue, sponsors, buyer intent, a newsletter and your own products, scored against peers | HTML page with a stack score, each of the five layers with its proof, monetization method gaps with linked peer offers, the brands that sponsor channels like yours, and the moves in build order |
-| [`sponsor-prospecting`](skills/sponsor-prospecting/) | Find sponsors for your channel (the creator's side): the brands already paying channels like yours and how to pitch each one. Also shows who sponsors a niche | Five brands to pitch, each with how many similar channels it pays, a linked sponsor read on a peer, why it fits and a pitch angle tied to one of your videos; affiliate programs apart; brands ruled out; an asking band and an opening line |
-| [`creator-prospecting`](skills/creator-prospecting/) | Find YouTube creators to sponsor for your product (the brand's side), matched to your buyer | 10 to 15 scored prospects with audience, current sponsors and contact path; the best fits with an outreach angle and a cost band; a CSV |
+| Skill | Use it when you want to... |
+|---|---|
+| [`revenue-maxxing`](skills/revenue-maxxing/) | Raise what your channel earns (the creator's side): ad revenue, sponsors, buyer intent, a newsletter and your own products, scored against peers |
+| [`sponsor-prospecting`](skills/sponsor-prospecting/) | Find sponsors for your channel (the creator's side): the brands already paying channels like yours and how to pitch each one. Also shows who sponsors a niche |
+| [`creator-prospecting`](skills/creator-prospecting/) | Find YouTube creators to sponsor for your product (the brand's side), matched to your buyer |
 
 ### 🧭 Channel strategist
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`roast-channel`](skills/roast-channel/) | Roast any channel, yours or anyone's: positioning, what works, what is holding it back, and what only it has | One-line diagnosis, what works, what holds it back, the assets it skips, the names its titles lean on, off-audience hits, look-alike packaging, next 3 tests |
-| [`audit-channel-risk`](skills/audit-channel-risk/) | Check whether one or several channels are at risk of being demonetized or terminated, from their own videos and what happened to the channels most like them | A visual HTML page: a demonetization score and a termination score out of 100 as gauges, the signals behind each, a check against each section of YouTube's monetization guidelines, the similar channels that were terminated or lost AdSense, and the actions to reduce the risk, with the proof in rows that open; a comparison table first for several channels |
-| [`reverse-engineer-channel`](skills/reverse-engineer-channel/) | Reverse engineer a channel you admire into the formulas that work for it, from its whole video list | Its outliers, the formats that work with their topics, title formulas and thumbnail formulas, what doesn't work, hook formulas, script structure, how it earns, and five learnings to copy, each with the skill and prompt to run next |
-| [`reverse-engineer-niche`](skills/reverse-engineer-niche/) | Reverse engineer a niche, or a channel's competitors, from 12 to 20 channels, emerging ones first | Niche guidelines book: paginated 16:9 HTML pages you can arrow through or print to PDF, one idea per page. Research (the niche, its channels, outliers, what to avoid and patterns that work), packaging (title formulas, words that win or are worn out, thumbnail compositions boxed on real thumbnails), storytelling (hook formulas, video formulas), learnings (do's and don'ts, new angles and, for a channel, gaps to win) and, on request, video ideas |
+| Skill | Use it when you want to... |
+|---|---|
+| [`roast-channel`](skills/roast-channel/) | Roast any channel, yours or anyone's: positioning, what works, what is holding it back, and what only it has |
+| [`audit-channel-risk`](skills/audit-channel-risk/) | Check whether one or several channels are at risk of being demonetized or terminated, from their own videos and what happened to the channels most like them |
+| [`reverse-engineer-channel`](skills/reverse-engineer-channel/) | Reverse engineer a channel you admire into the formulas that work for it, from its whole video list |
+| [`reverse-engineer-niche`](skills/reverse-engineer-niche/) | Reverse engineer a niche, or a channel's competitors, from 12 to 20 channels, emerging ones first |
 
 ### 💬 Audience researcher
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`comment-mining`](skills/comment-mining/) | Mine top comments for questions, objections, requests and audience language | Themes with verbatim quotes and likes, top comments, the audience's words, video ideas |
+| Skill | Use it when you want to... |
+|---|---|
+| [`comment-mining`](skills/comment-mining/) | Mine top comments for questions, objections, requests and audience language |
 
 ### 💡 Ideas
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`video-ideation`](skills/video-ideation/) | Get ranked video ideas for one channel from three sources: its own winning formats, its niche and related niches, plus same-audience channels on request | About ten ideas, each with a twist and linked proof, ranked by potential and fit |
+| Skill | Use it when you want to... |
+|---|---|
+| [`video-ideation`](skills/video-ideation/) | Get ranked video ideas for one channel from three sources: its own winning formats, its niche and related niches, plus same-audience channels on request |
 
 ### 🔌 Data layer
 
-| Skill | Use it when you want to... | Output |
-|---|---|---|
-| [`tubelab-mcp`](skills/tubelab-mcp/) | Drive the TubeLab tools well: costs, craft rules, quirks found in testing, and where the full API reference lives | Rules the other skills rely on; no artifact |
+| Skill | Use it when you want to... |
+|---|---|
+| [`tubelab-mcp`](skills/tubelab-mcp/) | Drive the TubeLab tools well: costs, craft rules, quirks found in testing, and where the full API reference lives |
 
 Every skill is one `SKILL.md`. Real outputs for every skill are in [`examples/`](examples/). Ordered chains for common jobs are in [`playbooks/`](playbooks/), including [`youtube-agency.md`](playbooks/youtube-agency.md), which runs all six roles from a blank page to a first video and a monetization plan.
 
