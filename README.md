@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="YouTube Research Skills for AI agents, by TubeLab" width="100%"></p>
+
 # YouTube Research Skills for AI Agents
 
 Practical AI agent skills for YouTube research, powered by the [TubeLab MCP](https://tubelab.net/youtube-mcp).
