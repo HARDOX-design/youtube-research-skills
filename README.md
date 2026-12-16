@@ -10,7 +10,7 @@ Together they work like a full YouTube agency with six roles: a niche scout, a v
 
 This is not endpoint routing. Each skill is a short research workflow: the judgment an expert strategist brings, the traps to avoid, and the report to produce. Every number comes from a tool response, every finding carries a linked channel and title, a view count, an outlier ratio and a date.
 
-> **Free skills, paid data.** This repo is open source and free: use it, twist it, fork it. The skills lean on TubeLab data, and that part needs a paid TubeLab account, from $29 a month. It is not raw YouTube data. It is enriched with revenue predictions, semantic search and audience estimates, behind 30+ filters, and it costs us thousands of dollars a month to maintain. To use the skills as they are, sign up at [tubelab.net](https://tubelab.net). To run them without TubeLab, see [Fork it without TubeLab](#fork-it-without-tubelab).
+> **Notice:** Some skills require TubeLab's paid plan for best results. The skills are open source and free to use, twist and fork. The data is what costs money: it includes revenue predictions, semantic search and audience estimates, with 30+ filters, and it costs us thousands of dollars a month to maintain. To use the skills as they are, sign up at [tubelab.net](https://tubelab.net). To run them without TubeLab, see [Fork it without TubeLab](#fork-it-without-tubelab).
 
 ## Install
 
@@ -65,12 +65,12 @@ Connect the TubeLab MCP once in your client: `https://public-api.tubelab.net/mcp
 - ChatGPT and Codex: the [TubeLab app](https://chatgpt.com/plugins/plugin_asdk_app_6ab3980fb1488191a9b26b3f59efd90b), OAuth. Codex supports ChatGPT apps, so no API key is needed there.
 - Grok Bot: ask a Bot to add the MCP server at the URL above (a Bot can add an MCP server that is not in its catalog by URL) and complete the authentication. Then hand the Bot this repo URL, or paste a `SKILL.md`, and ask it to save each one as a skill, starting with `tubelab-mcp`. Skills are shared by all your Bots; if a Bot cannot find one, open Connect apps and enable it under Private skills.
 - Grok Build (terminal): skills from the folders above; add the MCP from the `/mcps` modal.
-- Cursor and other IDE agents: a TubeLab API key as `Authorization: Bearer <key>` (Pro plan).
+- Cursor and other IDE agents: a TubeLab API key as `Authorization: Bearer <key>`.
 - Claude.ai and Claude Desktop also take skills directly: zip a skill folder (`cd skills && zip -r niche-finder.zip niche-finder/`), upload it under **Customize > Skills**, turn it on, and Claude loads it when a request matches. Upload `tubelab-mcp` too; the workflow skills name it.
 - ChatGPT desktop app and Codex: skills live in the **Skills** sidebar and in `.agents/skills/` of a repo; Codex also installs them with `$skill-installer`.
 - Any chat client that cannot install skills: paste `skills/tubelab-mcp/SKILL.md` and then the skill you want into the chat. Every skill is one file, so this works as is.
 
-Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/docs/api/mcp-server). The MCP is included from the Starter plan. Searches and niche analyses cost credits (channels 5, sponsors 5, niche analysis 5, outliers 2, trending formats 1); channel, video, transcript and comment reads are free.
+Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/docs/api/mcp-server). Searches and niche analyses cost credits; channel, video, transcript and comment reads are free.
 
 ## Fork it without TubeLab
 
