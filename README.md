@@ -72,17 +72,6 @@ Connect the TubeLab MCP once in your client: `https://public-api.tubelab.net/mcp
 
 Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/docs/api/mcp-server). Searches and niche analyses cost credits; channel, video, transcript and comment reads are free.
 
-## Fork it without TubeLab
-
-The skills are plain Markdown, so you can cut every TubeLab dependency:
-
-1. Delete `.mcp.json`, so the plugin stops registering the TubeLab MCP.
-2. Point your own data source at the same job: another MCP server, the YouTube Data API, or a scraper. Then replace the TubeLab tool names and filters in each `SKILL.md` and in `agents/` with your tools. [`skills/tubelab-mcp`](skills/tubelab-mcp/) lists every tool and filter the other skills use, so it is the map of what to replace. Delete it or rewrite it for your source.
-3. In each skill, read the line that starts **Without TubeLab**. It says what gets weaker with no TubeLab data, such as revenue estimates, views-to-subscribers ratios and the Content Authenticity filter. Keep the workflow and drop the steps your source cannot support.
-4. Remove `requires: tubelab-mcp` from each skill's front matter and the TubeLab wording from the descriptions. The same goes for `.claude-plugin/` and the [Setup](#setup) section, which you can rewrite. `node scripts/validate-skills.mjs` expects the TubeLab wording, so adjust it too.
-
-The judgment in the skills carries over: what to look for, the traps, and the report layout. The data behind it is the part you bring.
-
 ## Available Skills
 
 ### 🔭 Niche scout
@@ -257,3 +246,14 @@ The workflow skills lean on `tubelab-mcp` for tool costs, craft rules and quirks
 - [API Documentation](https://tubelab.net/docs/api/introduction)
 - [Pricing](https://tubelab.net/pricing)
 - [Contributing](CONTRIBUTING.md) · MIT license
+
+## Fork it without TubeLab
+
+The skills are plain Markdown, so you can cut every TubeLab dependency:
+
+1. Delete `.mcp.json`, so the plugin stops registering the TubeLab MCP.
+2. Point your own data source at the same job: another MCP server, the YouTube Data API, or a scraper. Then replace the TubeLab tool names and filters in each `SKILL.md` and in `agents/` with your tools. [`skills/tubelab-mcp`](skills/tubelab-mcp/) lists every tool and filter the other skills use, so it is the map of what to replace. Delete it or rewrite it for your source.
+3. In each skill, read the line that starts **Without TubeLab**. It says what gets weaker with no TubeLab data, such as revenue estimates, views-to-subscribers ratios and the Content Authenticity filter. Keep the workflow and drop the steps your source cannot support.
+4. Remove `requires: tubelab-mcp` from each skill's front matter and the TubeLab wording from the descriptions. The same goes for `.claude-plugin/` and the [Setup](#setup) section, which you can rewrite. `node scripts/validate-skills.mjs` expects the TubeLab wording, so adjust it too.
+
+The judgment in the skills carries over: what to look for, the traps, and the report layout. The data behind it is the part you bring.
